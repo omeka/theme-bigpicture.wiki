@@ -1,6 +1,6 @@
 ## Header and Footer 
 
-The theme supports an uploaded **Logo File** that replaces the site title text in the header. The logo will display at a maximum height of 48px in the header, meaning that if the uploaded logo file has a height larger than 48px, it will be scaled down automatically. By default, the header uses a black background, so transparent logos with light colors look best.
+The theme supports an uploaded **Logo File** that replaces the site title text in the header. The logo will display at a maximum height of 32px in the header, meaning that if the uploaded logo file has a height larger than 32px, it will be scaled down automatically. By default, the header uses a black background, so transparent logos with light colors look best.
 
 # Home
 
