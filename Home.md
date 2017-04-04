@@ -1,0 +1,1 @@
+This is the documentation for using "Big Picture", a theme for Omeka Classic. This project is part of a collection of image-centric themes designed for art historians and educators in mind.
